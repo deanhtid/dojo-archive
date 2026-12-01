@@ -18,3 +18,5 @@ uv run ty check dojo_archive.py
 - The feed holds children's photos and names. Keep them out of chat, evidence, tests and commit messages.
 - Use invented names in tests and documents. Tests and CI make no ClassDojo call.
 - Print counts and IDs only. Parents paste output into public issues.
+- When the commands above pass, commit and push straight to `main` with `git push origin HEAD:main`.
+  Do not open a pull request unless Dean asks for one.
